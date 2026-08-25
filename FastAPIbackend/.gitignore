@@ -1,0 +1,8 @@
+.venv
+.idea
+src/database.db
+
+**/.env
+**/.env.dev
+**/Dockerfile.dev
+**/docker-compose.dev.yml
